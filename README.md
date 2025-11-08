@@ -439,3 +439,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 Made with ❤️ by the NFT Staking Game Team
 
 </div># stack-nft
+# stack-nft

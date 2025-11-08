@@ -1,0 +1,445 @@
+/* Windows 90s Retro Theme Styles */
+
+:root {
+  /* Windows 98/Vista Color Palette */
+  --win-bg-primary: #C8C8C8;
+  --win-bg-secondary: #DFDFDF;
+  --win-bg-tertiary: #F0F0F0;
+  --win-border-dark: #808080;
+  --win-border-light: #FFFFFF;
+  --win-border-inset: #808080;
+  --win-text-primary: #000000;
+  --win-text-secondary: #404040;
+  --win-text-disabled: #808080;
+  
+  /* Custom Accent Colors */
+  --win-accent-1: #FF8F8F;
+  --win-accent-2: #FFF1CB;
+  --win-accent-3: #C2E2FA;
+  --win-accent-4: #B7A3E3;
+  
+  /* System Colors */
+  --win-blue: #000080;
+  --win-blue-light: #1084D0;
+  --win-gray-dark: #808080;
+  --win-gray-light: #C0C0C0;
+  --win-white: #FFFFFF;
+  --win-black: #000000;
+  
+  /* Button States */
+  --win-button-bg: #C0C0C0;
+  --win-button-hover: #D4D4D4;
+  --win-button-active: #A0A0A0;
+  --win-button-border: #FFFFFF #808080 #808080 #FFFFFF;
+  
+  /* Window Styles */
+  --win-titlebar-bg: linear-gradient(90deg, #000080, #1084D0);
+  --win-titlebar-text: #FFFFFF;
+  --win-window-bg: #C0C0C0;
+  --win-panel-bg: #C8C8C8;
+}
+
+/* Base Windows 98 Styles */
+.win98-container {
+  font-family: 'MS Sans Serif', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 11px;
+  background: var(--win-bg-primary);
+  color: var(--win-text-primary);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.win98-window {
+  background: var(--win-window-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.win98-titlebar {
+  background: var(--win-titlebar-bg);
+  color: var(--win-titlebar-text);
+  padding: 2px 4px;
+  font-weight: bold;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--win-border-dark);
+}
+
+.win98-titlebar-text {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.win98-titlebar-controls {
+  display: flex;
+  gap: 2px;
+}
+
+.win98-button {
+  background: var(--win-button-bg);
+  border: 2px solid;
+  border-color: var(--win-button-border);
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+  transition: none;
+}
+
+.win98-button:hover {
+  background: var(--win-button-hover);
+}
+
+.win98-button:active {
+  border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
+  background: var(--win-button-active);
+  transform: translate(1px, 1px);
+}
+
+.win98-button:disabled {
+  background: var(--win-gray-light);
+  color: var(--win-text-disabled);
+  cursor: not-allowed;
+}
+
+.win98-panel {
+  background: var(--win-panel-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 8px;
+  margin: 4px;
+}
+
+.win98-input {
+  background: var(--win-white);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  outline: none;
+}
+
+.win98-input:focus {
+  border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
+}
+
+.win98-select {
+  background: var(--win-white);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  cursor: pointer;
+}
+
+.win98-checkbox {
+  width: 13px;
+  height: 13px;
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  background: var(--win-white);
+  margin-right: 6px;
+  position: relative;
+  cursor: pointer;
+}
+
+.win98-checkbox:checked {
+  background: var(--win-white);
+}
+
+.win98-checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  top: -2px;
+  left: 1px;
+  font-size: 10px;
+  color: var(--win-black);
+}
+
+.win98-radio {
+  width: 13px;
+  height: 13px;
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  background: var(--win-white);
+  border-radius: 50%;
+  margin-right: 6px;
+  position: relative;
+  cursor: pointer;
+}
+
+.win98-radio:checked::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 5px;
+  height: 5px;
+  background: var(--win-black);
+  border-radius: 50%;
+}
+
+/* Retro Card Styles */
+.win98-card {
+  background: var(--win-panel-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 12px;
+  margin: 4px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.win98-card-header {
+  background: var(--win-bg-secondary);
+  border-bottom: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 4px 8px;
+  margin: -12px -12px 8px -12px;
+  font-weight: bold;
+  color: var(--win-text-primary);
+}
+
+/* Retro Progress Bar */
+.win98-progress {
+  background: var(--win-white);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.win98-progress-bar {
+  background: var(--win-blue-light);
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.win98-progress-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  animation: win98-shimmer 2s infinite;
+}
+
+@keyframes win98-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Retro Tabs */
+.win98-tabs {
+  background: var(--win-panel-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 4px;
+  margin: 4px;
+}
+
+.win98-tab {
+  background: var(--win-button-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 4px 12px;
+  margin-right: 2px;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+}
+
+.win98-tab.active {
+  background: var(--win-panel-bg);
+  border-bottom-color: var(--win-panel-bg);
+  position: relative;
+  z-index: 1;
+}
+
+.win98-tab:hover:not(.active) {
+  background: var(--win-button-hover);
+}
+
+/* Retro Table */
+.win98-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+}
+
+.win98-table th,
+.win98-table td {
+  border: 1px solid var(--win-border-dark);
+  padding: 4px 8px;
+  text-align: left;
+}
+
+.win98-table th {
+  background: var(--win-bg-secondary);
+  font-weight: bold;
+}
+
+.win98-table tr:nth-child(even) {
+  background: var(--win-bg-tertiary);
+}
+
+/* Retro Scrollbar */
+.win98-scrollbar::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+.win98-scrollbar::-webkit-scrollbar-track {
+  background: var(--win-panel-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+}
+
+.win98-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--win-gray-light);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+}
+
+.win98-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--win-gray-dark);
+}
+
+/* Retro Tooltip */
+.win98-tooltip {
+  background: var(--win-panel-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  position: absolute;
+  z-index: 1000;
+}
+
+/* Retro Loading */
+.win98-loading {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--win-border-light);
+  border-top: 2px solid var(--win-blue-light);
+  border-radius: 50%;
+  animation: win98-spin 1s linear infinite;
+}
+
+@keyframes win98-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Retro Alert Box */
+.win98-alert {
+  background: var(--win-panel-bg);
+  border: 2px solid;
+  border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
+  padding: 16px;
+  margin: 8px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.win98-alert-icon {
+  width: 32px;
+  height: 32px;
+  margin-right: 12px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.win98-alert-message {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 11px;
+  font-family: 'MS Sans Serif', sans-serif;
+}
+
+/* Accent Color Variations */
+.win98-accent-1 {
+  background: var(--win-accent-1);
+  color: var(--win-white);
+}
+
+.win98-accent-2 {
+  background: var(--win-accent-2);
+  color: var(--win-black);
+}
+
+.win98-accent-3 {
+  background: var(--win-accent-3);
+  color: var(--win-black);
+}
+
+.win98-accent-4 {
+  background: var(--win-accent-4);
+  color: var(--win-white);
+}
+
+/* Retro Animations */
+.win98-blink {
+  animation: win98-blink 1s infinite;
+}
+
+@keyframes win98-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .win98-container {
+    font-size: 10px;
+  }
+  
+  .win98-button {
+    padding: 3px 6px;
+    font-size: 10px;
+  }
+  
+  .win98-card {
+    padding: 8px;
+  }
+}
+
+/* Focus States for Accessibility */
+.win98-button:focus,
+.win98-input:focus,
+.win98-select:focus {
+  outline: 2px dotted var(--win-black);
+  outline-offset: 2px;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .win98-container {
+    background: var(--win-white);
+    color: var(--win-black);
+  }
+  
+  .win98-button {
+    background: var(--win-white);
+    border-color: var(--win-black);
+  }
+}
